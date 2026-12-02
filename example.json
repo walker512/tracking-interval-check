@@ -1,0 +1,86 @@
+{
+  "session": "syn-session",
+  "space": "stage",
+  "max_gap_ticks": 15,
+  "threshold_mm": 5,
+  "change_history": "complete",
+  "changes": [
+    {
+      "session": "syn-session",
+      "space": "stage",
+      "tick": 130
+    }
+  ],
+  "samples": [
+    {
+      "tick": 100,
+      "valid": true,
+      "tracked": true,
+      "position_mm": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 110,
+      "valid": true,
+      "tracked": false,
+      "position_mm": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 125,
+      "valid": true,
+      "tracked": true,
+      "position_mm": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 130,
+      "valid": true,
+      "tracked": true,
+      "position_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 140,
+      "valid": false,
+      "tracked": false,
+      "position_mm": [
+        88,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 145,
+      "valid": true,
+      "tracked": true,
+      "position_mm": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "tick": 155,
+      "valid": true,
+      "tracked": true,
+      "position_mm": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
